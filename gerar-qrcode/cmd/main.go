@@ -8,6 +8,7 @@ import (
 	"github.com/Israel-Ferreira/qrcode-facil/gerar-qrcode/internal/handlers"
 	"github.com/Israel-Ferreira/qrcode-facil/gerar-qrcode/internal/repositories"
 	"github.com/Israel-Ferreira/qrcode-facil/gerar-qrcode/internal/usecases"
+	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
 	"github.com/joho/godotenv"
 )
@@ -54,6 +55,8 @@ func main() {
 
 	router := gin.Default()
 	router.Use(gin.Logger())
+
+	router.Use(cors.Default())
 
 	router.POST("/generate-qrcode", handler.GenerateQrCode)
 

@@ -36,7 +36,7 @@ func (u *UploadQrCodeImgUseCaseImpl) Execute(qrCodeBytes []byte) (string, error)
 		return "", fmt.Errorf("failed to upload QR code image: %w", err)
 	}
 
-	url, err := url.Parse(fmt.Sprintf("https://localhost:9000/%s/%s", u.bucket, filenameKey))
+	url, err := url.Parse(fmt.Sprintf("http://localhost:9000/%s/%s", u.bucket, filenameKey))
 
 	if err != nil {
 		return "", fmt.Errorf("failed to parse QR code image URL: %w", err)

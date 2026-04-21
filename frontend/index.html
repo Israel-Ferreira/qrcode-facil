@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend - QRCODE Facil</title>
+</head>
+<body>
+    <h1>Bem-vindo ao QRCODE Facil</h1>
+    <p>Esta é a interface do frontend para o projeto de geração de QR Codes.</p>
+    
+    <main>
+        <h2>Gerar QR Code</h2>
+        <form id="qrForm">
+            <label for="qrData">Digite os dados para o QR Code:</label><br>
+            <input type="text" id="qrData" name="qrData" required><br><br>
+            <button type="button" id="generateBtn">Gerar QR Code</button>
+        </form>
+
+        <div id="qrResult">
+            <!-- O QR Code gerado será exibido aqui -->
+
+            <img id="qrCodeImage" src="" alt="QR Code Gerado" style="display:none;">
+
+        </div>
+    </main>
+    
+</body>
+<footer>
+    <p>&copy; 2026 QRCODE Facil. Todos os direitos reservados.</p>
+    <script src="js/main.js"></script>
+</footer>
+</html>

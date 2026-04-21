@@ -44,8 +44,9 @@ func (qrc *QrCodeHandler) GenerateQrCode(ctx *gin.Context) {
 	}
 
 	msg := gin.H{
-		"msg": "QrCode gerado com sucesso",
-		"id":  id,
+		"msg":       "QrCode gerado com sucesso",
+		"id":        id,
+		"objectUrl": objectUrl,
 	}
 
 	ctx.JSON(http.StatusCreated, msg)
